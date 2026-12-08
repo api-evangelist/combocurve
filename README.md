@@ -72,26 +72,58 @@ ComboCurve is an oil & gas well forecasting, type-curve, reserves and economics 
 
 Everything profiled for ComboCurve is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/combocurve/](https://apis.io/providers/combocurve/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (50)
 
-- [ComboCurve v1 custom-columns API](https://apis.io/apis/combocurve/combocurve-v1-custom-columns-api/) — custom-columns operations
-- [ComboCurve v1 daily-productions API](https://apis.io/apis/combocurve/combocurve-v1-daily-productions-api/) — daily-productions operations
-- [ComboCurve v1 directional-surveys API](https://apis.io/apis/combocurve/combocurve-v1-directional-surveys-api/) — directional-surveys operations
-- [ComboCurve v1 econ-models API](https://apis.io/apis/combocurve/combocurve-v1-econ-models-api/) — econ-models operations
-- [ComboCurve v1 econ-runs API](https://apis.io/apis/combocurve/combocurve-v1-econ-runs-api/) — econ-runs operations
-- [ComboCurve v1 exports API](https://apis.io/apis/combocurve/combocurve-v1-exports-api/) — exports operations
-- [ComboCurve v1 forecast-configurations API](https://apis.io/apis/combocurve/combocurve-v1-forecast-configurations-api/) — forecast-configurations operations
-- [ComboCurve v1 forecast-daily-volumes API](https://apis.io/apis/combocurve/combocurve-v1-forecast-daily-volumes-api/) — forecast-daily-volumes operations
-- [ComboCurve v1 forecast-monthly-volumes API](https://apis.io/apis/combocurve/combocurve-v1-forecast-monthly-volumes-api/) — forecast-monthly-volumes operations
-- [ComboCurve v1 monthly-productions API](https://apis.io/apis/combocurve/combocurve-v1-monthly-productions-api/) — monthly-productions operations
-- [ComboCurve v1 ownership-qualifiers API](https://apis.io/apis/combocurve/combocurve-v1-ownership-qualifiers-api/) — ownership-qualifiers operations
-- [ComboCurve v1 projects API](https://apis.io/apis/combocurve/combocurve-v1-projects-api/) — projects operations
-- [ComboCurve v1 tags API](https://apis.io/apis/combocurve/combocurve-v1-tags-api/) — tags operations
-- [ComboCurve v1 users API](https://apis.io/apis/combocurve/combocurve-v1-users-api/) — users operations
-- [ComboCurve v1 well-comments API](https://apis.io/apis/combocurve/combocurve-v1-well-comments-api/) — well-comments operations
-- [ComboCurve v1 wells API](https://apis.io/apis/combocurve/combocurve-v1-wells-api/) — wells operations
-- [ComboCurve v1 wells-identifiers API](https://apis.io/apis/combocurve/combocurve-v1-wells-identifiers-api/) — wells-identifiers operations
-- [ComboCurve v2 exports API](https://apis.io/apis/combocurve/combocurve-v2-exports-api/) — exports operations
+- [ComboCurve Actual Forecast API](https://apis.io/apis/combocurve/combocurve-actualforecast-api/) — The ActualForecast API from ComboCurve — 4 operation(s) for actualforecast.
+- [ComboCurve Aries Forecast API](https://apis.io/apis/combocurve/combocurve-ariesforecast-api/) — The AriesForecast API from ComboCurve — 1 operation(s) for ariesforecast.
+- [ComboCurve Capex API](https://apis.io/apis/combocurve/combocurve-capex-api/) — The Capex API from ComboCurve — 4 operation(s) for capex.
+- [ComboCurve Company Wells API](https://apis.io/apis/combocurve/combocurve-companywells-api/) — The CompanyWells API from ComboCurve — 2 operation(s) for companywells.
+- [ComboCurve Custom Columns API](https://apis.io/apis/combocurve/combocurve-customcolumns-api/) — The CustomColumns API from ComboCurve — 1 operation(s) for customcolumns.
+- [ComboCurve Daily Productions API](https://apis.io/apis/combocurve/combocurve-dailyproductions-api/) — The DailyProductions API from ComboCurve — 1 operation(s) for dailyproductions.
+- [ComboCurve Daily Volumes API](https://apis.io/apis/combocurve/combocurve-dailyvolumes-api/) — The DailyVolumes API from ComboCurve — 2 operation(s) for dailyvolumes.
+- [ComboCurve Date Settings API](https://apis.io/apis/combocurve/combocurve-datesettings-api/) — The DateSettings API from ComboCurve — 4 operation(s) for datesettings.
+- [ComboCurve Depreciation API](https://apis.io/apis/combocurve/combocurve-depreciation-api/) — The Depreciation API from ComboCurve — 4 operation(s) for depreciation.
+- [ComboCurve Differentials API](https://apis.io/apis/combocurve/combocurve-differentials-api/) — The Differentials API from ComboCurve — 4 operation(s) for differentials.
+- [ComboCurve Directional Surveys API](https://apis.io/apis/combocurve/combocurve-directionalsurveys-api/) — The DirectionalSurveys API from ComboCurve — 2 operation(s) for directionalsurveys.
+- [ComboCurve Econ Models API](https://apis.io/apis/combocurve/combocurve-econmodels-api/) — The EconModels API from ComboCurve — 4 operation(s) for econmodels.
+- [ComboCurve Econ Models Assignments API](https://apis.io/apis/combocurve/combocurve-econmodelsassignments-api/) — The EconModelsAssignments API from ComboCurve — 1 operation(s) for econmodelsassignments.
+- [ComboCurve Econ Run Results API](https://apis.io/apis/combocurve/combocurve-econrunresults-api/) — The EconRunResults API from ComboCurve — 1 operation(s) for econrunresults.
+- [ComboCurve Econ Runs API](https://apis.io/apis/combocurve/combocurve-econruns-api/) — The EconRuns API from ComboCurve — 4 operation(s) for econruns.
+- [ComboCurve Emissions API](https://apis.io/apis/combocurve/combocurve-emissions-api/) — The Emissions API from ComboCurve — 2 operation(s) for emissions.
+- [ComboCurve Escalation API](https://apis.io/apis/combocurve/combocurve-escalation-api/) — The Escalation API from ComboCurve — 4 operation(s) for escalation.
+- [ComboCurve Expenses API](https://apis.io/apis/combocurve/combocurve-expenses-api/) — The Expenses API from ComboCurve — 4 operation(s) for expenses.
+- [ComboCurve Exports API](https://apis.io/apis/combocurve/combocurve-exports-api/) — The Exports API from ComboCurve — 1 operation(s) for exports.
+- [ComboCurve Fluid Models API](https://apis.io/apis/combocurve/combocurve-fluidmodels-api/) — The FluidModels API from ComboCurve — 2 operation(s) for fluidmodels.
+- [ComboCurve Forecast Output API](https://apis.io/apis/combocurve/combocurve-forecastoutput-api/) — The ForecastOutput API from ComboCurve — 2 operation(s) for forecastoutput.
+- [ComboCurve Forecast Parameters API](https://apis.io/apis/combocurve/combocurve-forecastparameters-api/) — The ForecastParameters API from ComboCurve — 2 operation(s) for forecastparameters.
+- [ComboCurve Forecasts API](https://apis.io/apis/combocurve/combocurve-forecasts-api/) — The Forecasts API from ComboCurve — 3 operation(s) for forecasts.
+- [ComboCurve Forecast Volumes API](https://apis.io/apis/combocurve/combocurve-forecastvolumes-api/) — The ForecastVolumes API from ComboCurve — 2 operation(s) for forecastvolumes.
+- [ComboCurve General Options API](https://apis.io/apis/combocurve/combocurve-generaloptions-api/) — The GeneralOptions API from ComboCurve — 4 operation(s) for generaloptions.
+- [ComboCurve Monthly Export API](https://apis.io/apis/combocurve/combocurve-monthlyexport-api/) — The MonthlyExport API from ComboCurve — 2 operation(s) for monthlyexport.
+- [ComboCurve Monthly Productions API](https://apis.io/apis/combocurve/combocurve-monthlyproductions-api/) — The MonthlyProductions API from ComboCurve — 1 operation(s) for monthlyproductions.
+- [ComboCurve One Liners API](https://apis.io/apis/combocurve/combocurve-oneliners-api/) — The OneLiners API from ComboCurve — 3 operation(s) for oneliners.
+- [ComboCurve Ownership Qualifiers API](https://apis.io/apis/combocurve/combocurve-ownershipqualifiers-api/) — The OwnershipQualifiers API from ComboCurve — 2 operation(s) for ownershipqualifiers.
+- [ComboCurve Ownership Reversion API](https://apis.io/apis/combocurve/combocurve-ownershipreversion-api/) — The OwnershipReversion API from ComboCurve — 4 operation(s) for ownershipreversion.
+- [ComboCurve Pricing API](https://apis.io/apis/combocurve/combocurve-pricing-api/) — The Pricing API from ComboCurve — 4 operation(s) for pricing.
+- [ComboCurve Production Taxes API](https://apis.io/apis/combocurve/combocurve-productiontaxes-api/) — The ProductionTaxes API from ComboCurve — 4 operation(s) for productiontaxes.
+- [ComboCurve Project Custom Columns API](https://apis.io/apis/combocurve/combocurve-projectcustomcolumns-api/) — The ProjectCustomColumns API from ComboCurve — 1 operation(s) for projectcustomcolumns.
+- [ComboCurve Project Daily Productions API](https://apis.io/apis/combocurve/combocurve-projectdailyproductions-api/) — The ProjectDailyProductions API from ComboCurve — 1 operation(s) for projectdailyproductions.
+- [ComboCurve Project Monthly Productions API](https://apis.io/apis/combocurve/combocurve-projectmonthlyproductions-api/) — The ProjectMonthlyProductions API from ComboCurve — 1 operation(s) for projectmonthlyproductions.
+- [ComboCurve Projects API](https://apis.io/apis/combocurve/combocurve-projects-api/) — The Projects API from ComboCurve — 2 operation(s) for projects.
+- [ComboCurve Project Wells API](https://apis.io/apis/combocurve/combocurve-projectwells-api/) — The ProjectWells API from ComboCurve — 2 operation(s) for projectwells.
+- [ComboCurve Qualifiers API](https://apis.io/apis/combocurve/combocurve-qualifiers-api/) — The Qualifiers API from ComboCurve — 1 operation(s) for qualifiers.
+- [ComboCurve Reserves Categories API](https://apis.io/apis/combocurve/combocurve-reservescategories-api/) — The ReservesCategories API from ComboCurve — 4 operation(s) for reservescategories.
+- [ComboCurve Riskings API](https://apis.io/apis/combocurve/combocurve-riskings-api/) — The Riskings API from ComboCurve — 4 operation(s) for riskings.
+- [ComboCurve Scenario Combos API](https://apis.io/apis/combocurve/combocurve-scenariocombos-api/) — The ScenarioCombos API from ComboCurve — 1 operation(s) for scenariocombos.
+- [ComboCurve Scenarios API](https://apis.io/apis/combocurve/combocurve-scenarios-api/) — The Scenarios API from ComboCurve — 3 operation(s) for scenarios.
+- [ComboCurve Scenario Well Assignments API](https://apis.io/apis/combocurve/combocurve-scenariowellassignments-api/) — The ScenarioWellAssignments API from ComboCurve — 1 operation(s) for scenariowellassignments.
+- [ComboCurve Stream Properties API](https://apis.io/apis/combocurve/combocurve-streamproperties-api/) — The StreamProperties API from ComboCurve — 4 operation(s) for streamproperties.
+- [ComboCurve Tags API](https://apis.io/apis/combocurve/combocurve-tags-api/) — The Tags API from ComboCurve — 1 operation(s) for tags.
+- [ComboCurve Type Curves API](https://apis.io/apis/combocurve/combocurve-typecurves-api/) — The TypeCurves API from ComboCurve — 5 operation(s) for typecurves.
+- [ComboCurve User Resource Roles API](https://apis.io/apis/combocurve/combocurve-userresourceroles-api/) — The UserResourceRoles API from ComboCurve — 1 operation(s) for userresourceroles.
+- [ComboCurve Well Comments API](https://apis.io/apis/combocurve/combocurve-wellcomments-api/) — The WellComments API from ComboCurve — 1 operation(s) for wellcomments.
+- [ComboCurve Well Indentifiers API](https://apis.io/apis/combocurve/combocurve-wellindentifiers-api/) — The WellIndentifiers API from ComboCurve — 1 operation(s) for wellindentifiers.
+- [ComboCurve Wells API](https://apis.io/apis/combocurve/combocurve-wells-api/) — The Wells API from ComboCurve — 2 operation(s) for wells.
 
 ### Published properties
 
@@ -102,6 +134,49 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [combocurve](https://apis.io/servers/combocurve/combocurve/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ComboCurve Agentic Access](https://apis.io/agentic-access/combocurve/combocurve-agentic-access/)
+
+#### JSON Schema (150)
+
+The data models the API reads and writes.
+
+- [ActualForecastInputList](https://apis.io/schemas/combocurve/combocurve-actual-forecast-input-list/)
+- [ActualForecastMultiStatusResponse](https://apis.io/schemas/combocurve/combocurve-actual-forecast-multi-status-response/)
+- [ActualForecastResponse](https://apis.io/schemas/combocurve/combocurve-actual-forecast-response/)
+- [ActualForecastResponseList](https://apis.io/schemas/combocurve/combocurve-actual-forecast-response-list/)
+- [AriesForecastList](https://apis.io/schemas/combocurve/combocurve-aries-forecast-list/)
+- [Capex](https://apis.io/schemas/combocurve/combocurve-capex/)
+- [CapexInputList](https://apis.io/schemas/combocurve/combocurve-capex-input-list/)
+- [CapexList](https://apis.io/schemas/combocurve/combocurve-capex-list/)
+- [CapexMultiStatusResponse](https://apis.io/schemas/combocurve/combocurve-capex-multi-status-response/)
+- [CompanyDateSettings](https://apis.io/schemas/combocurve/combocurve-company-date-settings/)
+- [CompanyDateSettingsInputList](https://apis.io/schemas/combocurve/combocurve-company-date-settings-input-list/)
+- [CompanyDateSettingsList](https://apis.io/schemas/combocurve/combocurve-company-date-settings-list/)
+- [CompanyEconModel](https://apis.io/schemas/combocurve/combocurve-company-econ-model/)
+- [CompanyEconModelList](https://apis.io/schemas/combocurve/combocurve-company-econ-model-list/)
+- [CompanyWellInputList](https://apis.io/schemas/combocurve/combocurve-company-well-input-list/)
+- [CompanyWellMultiStatusResponse](https://apis.io/schemas/combocurve/combocurve-company-well-multi-status-response/)
+- [CustomColumns](https://apis.io/schemas/combocurve/combocurve-custom-columns/)
+- [DailyProductionInputList](https://apis.io/schemas/combocurve/combocurve-daily-production-input-list/)
+- [DailyProductionList](https://apis.io/schemas/combocurve/combocurve-daily-production-list/)
+- [DailyProductionPatchInputList](https://apis.io/schemas/combocurve/combocurve-daily-production-patch-input-list/)
+- [DateSettings](https://apis.io/schemas/combocurve/combocurve-date-settings/)
+- [DateSettingsInputList](https://apis.io/schemas/combocurve/combocurve-date-settings-input-list/)
+- [DateSettingsList](https://apis.io/schemas/combocurve/combocurve-date-settings-list/)
+- [Depreciation](https://apis.io/schemas/combocurve/combocurve-depreciation/)
+- [DepreciationInputList](https://apis.io/schemas/combocurve/combocurve-depreciation-input-list/)
+- …and 125 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Combocurve Context](https://apis.io/jsonld/combocurve/combocurve-context/)
 
 #### Collections (18)
 
@@ -130,14 +205,20 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Combocurve Openapi Overlay](https://apis.io/overlays/combocurve/combocurve-openapi-overlay/)
+- [ComboCurve Openapi Overlay](https://apis.io/overlays/combocurve/combocurve-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ComboCurve API Rules](https://apis.io/rules/combocurve/combocurve-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Combocurve Authentication](https://apis.io/security/combocurve/combocurve-authentication/)
-- [Combocurve Domain Security](https://apis.io/security/combocurve/combocurve-domain-security/)
+- [ComboCurve Authentication](https://apis.io/security/combocurve/combocurve-authentication/)
+- [ComboCurve Domain Security](https://apis.io/security/combocurve/combocurve-domain-security/)
 
 ## Where to find this API
 
@@ -155,18 +236,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 52.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 7.9 |
+| Contract quality | 60.9 |
+| Contract governance | 18.2 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 63.7 |
-| Access clarity | 27.6 |
+| Access clarity | 40.4 |
 
-**Agent readiness 31.5** — agent-ready
+**Agent readiness 45.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -174,7 +255,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
@@ -185,14 +266,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.5** — Energy & Utilities
+**Regulatory alignment 15.6** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/combocurve/](https://apis.io/providers/combocurve/).
 
