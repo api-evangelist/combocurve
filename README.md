@@ -220,6 +220,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [ComboCurve Authentication](https://apis.io/security/combocurve/combocurve-authentication/)
 - [ComboCurve Domain Security](https://apis.io/security/combocurve/combocurve-domain-security/)
 
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [ComboCurve Scopes](https://apis.io/scopes/combocurve/combocurve-scopes/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
